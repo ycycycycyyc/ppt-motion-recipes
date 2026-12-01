@@ -9,7 +9,7 @@ description: 制作、拆解或复用可编辑的 PowerPoint 进阶动效。适�
 
 **页内动画默认自动播放。** 在新演示稿里，将每组的第一个动作设为「与上一动画同时」，让它随页面进入而启动。组内的同步、延迟、先后次序和循环次数按配方保留。新建讲演稿默认由演示者单击翻页，跨页转场随翻页开始。用户指定点击启动或定时换页时，按其要求设置。
 
-本技能的 23 个独立样例保留自动换页计时，便于在桌面 PowerPoint 里从头看完一组。按《潮汐档案》的演示页码查找效果，可打开[动效与页码对照表](README.md#动效与页码对照)。
+本技能包含 50 个独立样例，覆盖22 种单页动画、28 种跨页转场。《模型怎样读懂一张图》使用页内自动启动、手动翻页。可按[动效与页码对照](README.md#动效与页码对照)找到整稿中的每项效果。
 
 先确定画面中哪些对象固定、哪些在动、运动在哪个时刻结束。把页内对象动画、目标页的转场时长、每页停留时间分别记录。修改用户的演示稿时，先定位目标页及它的前后页，保留相关对象名、既有动画顺序和用户指定的换片方式。给已有动画的对象追加效果时，用功能区的「添加动画」，并对照动画窗格核对追加前后的顺序和触发。
 
@@ -30,6 +30,10 @@ description: 制作、拆解或复用可编辑的 PowerPoint 进阶动效。适�
 | 照片带连续通过窗口，回到起点也没有跳变 | 复制等距序列，按一整周期匀速移动并重复 | [照片带无缝循环](assets/periodic-photo-strip.pptx) |
 | 多张卡片从同一中心向各自的放射位置接力 | 分别设置基本缩放的起点和错开的重复计时 | [径向照片错时循环](assets/radial-zoom-cards.pptx) |
 
+本次新增 10 种单页动画。按名称与动作查阅[分步做法、视频定位和对应样例](references/vision-single.md)。
+
+同图斜切片错时归位、错位数字滚轴、异形取景孔巡游回中、等角悬浮图阵与随动倒影、固定唱针与透景唱盘、曲屏影像与上行字幕、横移字带透出影像、分离双窗共播同一段视频、飞墨多孔同步扩散、六面立体图环转盘。
+
 [镂空窗口](references/recipes.md) · [横移照片带](references/gallery-and-reveals.md) · [章节数字](references/chapter-entrances.md) · [片尾、反相字窗与划光](references/cinematic-animations.md) · [旋转窗](references/ring-gallery-and-opening.md) · [双排和循环图片](references/synchronized-loops.md)
 
 ## 转场
@@ -47,6 +51,10 @@ description: 制作、拆解或复用可编辑的 PowerPoint 进阶动效。适�
 | 封面同心菱框变为一排有编号的章节入口 | 四框独立匹配，平滑插值位置、宽高和角度 | [同心菱框展开成目录](assets/diamond-cover-to-contents.pptx) |
 | 同色窄片从一侧铺出分层透明的文字区 | 实色板与多档透明色片从幕外按对象平滑至各处 | [分层透明色片铺展](assets/stepped-gradient-spread.pptx) |
 | 一幅照片缩回章栏，下一幅从相邻章栏横向打开 | 图与章栏分别匹配，多页平滑插值宽度和位置 | [手风琴栏目拉伸](assets/accordion-photo-panels.pptx) |
+
+本次新增 17 种跨页转场。按名称与动作查阅[分步做法、视频定位和对应样例](references/vision-transitions.md)。
+
+嵌套图环纵深推进、抽屉式编号目录、花瓣图块旋展、固定聚光与轮流登场、宽斜板收成三栏换边、对照滑杆横扫、点击缩略图定位并返回、六边图窗与边框逆向换景、局部毛玻璃滑带、同源圆盘分层旋转换景、四分之一转窗换图、前景由地平线拔起、前景直立与透视底板、镂空编号卡绕竖轴换面、灰彩样本前后景交接、斜缝分栏抽出文字、固定画廊逐灯交叉淡化。
 
 [文字蒙版开场](references/recipes.md) · [波浪开缝和彩色斜片](references/gallery-and-reveals.md) · [卷轴、折扇和翻书](references/paper-transitions.md) · [圆环和缩略图](references/ring-gallery-and-opening.md) · [菱框、色片和手风琴栏](references/layout-transitions.md)
 
